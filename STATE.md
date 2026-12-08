@@ -10,6 +10,6 @@
 
 **`v2.1.0` brings the template and the definition texts into line with the complete definition `v2.1.0`** (`49GAION/DR-0048`, `DR-0049`): only AIOCs and HOAC positions; who holds a position, and how, is the organisation's own mechanism, outside the system. The texts stay written clean, as from `v2.0.0` (`49GAION/DR-0047`): they state their current meaning in their body, and the wording they superseded is listed at the end of each text and kept at the earlier tags.
 
-**Since `v2.2.1`, on `main`, unreleased:** none.
+**Since `v2.2.1`, on `main`, unreleased:** `49GAION/DR-0056`, a proposal from an `[ORG]AION` in build, generalised: what an AIOC works with (Services, its own tools and Providers; `docs/WHAT-IS-AN-AIOC.md`, §12); the Panel as a window, the shared panel and sign-in by position (`docs/STANDARD-CAPABILITIES.md`, §4.4); and the blueprint template's §8 gains a table of Services and a table of Providers, its fields otherwise unchanged.
 
 Powered by 49GAION

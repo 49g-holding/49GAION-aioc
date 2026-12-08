@@ -269,6 +269,18 @@ All model calls go through the **shared AI gateway**: the tool gateway in the `[
 |---|---|---|---|
 | | | Panel | |
 
+**Services (`49GAION/DR-0056`).** The Services this AIOC owns, and those it uses, one row each (Standard §5.4). A Service is shared running software that does one function for more than one unit: code, not AI, with no authority of its own. A tool above that a second unit comes to need becomes a Service, decided as a new Service is.
+
+| Service | Owned or used | Function, in one line | Contract version | Fixed test, last result (source, time) | Its stop |
+|---|---|---|---|---|---|
+| | `<owned / used>` | | | `<NOT_RUN / PASS / FAIL>` | |
+
+**Providers (`49GAION/DR-0056`).** The outside suppliers this AIOC holds under a contract, one row each (Standard §5.4, item 7). A Provider is never an actor and holds no authority.
+
+| Provider role | What it supplies | Services and ports that depend on it | Contract term | Exit plan |
+|---|---|---|---|---|
+| | | | | |
+
 **Mechanism register (GOV, 14 October 2026).** Every mechanism this AIOC uses, one row each. A row is never deleted, and every change that builds a mechanism cites its row (Standard §3.2).
 
 | ID | Mechanism | What it does | Where it lives | Today | Target |

@@ -112,3 +112,13 @@ Inside and between AIOCs:
 
 Sources: GOV, 14 October 2026.
 
+## 12. What an AIOC works with: Services, its own tools and Providers
+
+Besides its Pods and Cells, an AIOC works with three things that are not units and hold no authority (Standard §5.4; `49GAION/DR-0056`).
+
+1. **Services.** Shared running software that does one function for more than one unit: code, not AI. An AIOC may own a Service, and then answers for its function, its contract, its fixed test and every change to it; owning it adds no unit, no seat and no authority to the AIOC. It may use Services others own, each within its own grants. Every act a Service carries for the AIOC is recorded under the AIOC's calling part, never under the Service (Protocol §26, item 2). Its blueprint lists both (template §8).
+2. **Its own tools.** Software the AIOC uses alone, off the path of the live operation, is its own tool, listed in its blueprint. When a second unit needs it, it becomes a Service, decided by the human position over the AIOC that will own it.
+3. **Providers.** An outside supplier used under a contract is a Provider: never an actor, never holding authority. An AIOC that holds a Provider holds its contract and its exit plan, and lists it in its blueprint; what the Provider returns is external input (Standard §4.4, item 22).
+4. **Its panel is a window.** The AIOC's Panel writes no register, calls no model and keeps no copy of its Chief of Staff's instruction, memory or history; where it works in a shared panel, its workspace there is its Panel for that work (Standard §5.1, item 10; `STANDARD-CAPABILITIES.md`, §4.4).
+
+Sources: `49GAION/DR-0056`.
