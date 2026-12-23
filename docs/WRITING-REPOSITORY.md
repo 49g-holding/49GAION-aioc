@@ -22,13 +22,13 @@ Sources: DR-0019, DR-0021; GOV, 16 October 2026.
 
 1. **Cards.** The cards in `cards/` are exactly what the tool generates from the blueprint, and they validate against the schemas of `49GAION-protocol`.
 2. **Contracts.** Every valid example validates; every must-fail example is refused at the place its reason names; every pinned outside text is read at its pinned commit and has its pinned SHA-256.
-3. **Names.** No organisation's name, host or code in a repository that is public (Naming Standard R9), checked by the scanner of `49GAION-protocol`.
-4. **Language.** Any rule the organisation sets for the language of its shared texts.
+3. **Names.** No organization's name, host or code in a repository that is public (Naming Standard R9), checked by the scanner of `49GAION-protocol`.
+4. **Language.** Any rule the organization sets for the language of its shared texts.
 
 A reference workflow for checks 1 to 3 is `template/writing-repository-checks.yml`.
 
 ## Where it lives and who sees it
 
-The writing repository is recorded before it is created, with its name, its visibility and its platform (Naming Standard R9). It may be public only when it holds no organisation's data; its `-records` and `-records-restricted` repositories are never public. Where it also holds a Library mother blueprint, the Library register pins it.
+The writing repository is recorded before it is created, with its name, its visibility and its platform (Naming Standard R9). It may be public only when it holds no organization's data; its `-records` and `-records-restricted` repositories are never public. Where it also holds a Library mother blueprint, the Library register pins it.
 
 Powered by 49GAION

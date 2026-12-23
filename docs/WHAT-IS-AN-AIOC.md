@@ -1,14 +1,14 @@
 # What an AIOC is
 
-**Version `v2.2.1` · approved by the governing seat (GOV) of 49GAION.** Part of the 49GAION Standard (`49g-holding/49GAION`, `upstream/49GAION-UPSTREAM.md` §5.1). Where this page and the Standard differ, the Standard governs.
+**Version `v2.3.0` · approved by the governing seat (GOV) of 49GAION.** Part of the 49GAION Standard (`49g-holding/49GAION`, `upstream/49GAION-UPSTREAM.md` §5.1). Where this page and the Standard differ, the Standard governs.
 
 ## 1. Definition
 
-An **AIOC** (AI Operating Core) is an AI unit of one organisation, coded `[ORG]AIOC-[INITIALS]`. It belongs to that organisation's `[ORG]AION`. The AIOC is the only unit kind: a unit is a part with its own Blueprint, and Pods and Cells are parts with cards inside it. Inside it, its Blueprint holds Cells and Pods (`CELLS-AND-PODS.md`). HOAC (Human Oversight & Accountability Control) is a label of human accountability that sits on a Cell, a Pod or the whole AIOC. AI does the work; the AIOC's `[ORG]HOAC-ACS` seat oversees it.
+An **AIOC** (AI Operating Core) is an AI unit of one organization, coded `[ORG]AIOC-[INITIALS]`. It belongs to that organization's `[ORG]AION`. The AIOC is the only unit kind: a unit is a part with its own Blueprint, and Pods and Cells are parts with cards inside it. Inside it, its Blueprint holds Cells and Pods (`CELLS-AND-PODS.md`). HOAC (Human Oversight & Accountability Control) is a label of human accountability that sits on a Cell, a Pod or the whole AIOC. AI does the work; the AIOC's `[ORG]HOAC-ACS` seat oversees it.
 
-49GAION is an organisation design framework: a framework for building organisations from interchangeable AI and human parts.
+49GAION is an organization design framework: a framework for building organizations from interchangeable AI and human parts.
 
-**The product: `[ORG]AION`**, the AI Operating Nexus of one organisation; its one definition is in the 49GAION Standard, §1.3, item 1 ([`49GAION/upstream/49GAION-UPSTREAM.md`](https://github.com/49g-holding/49GAION/blob/main/upstream/49GAION-UPSTREAM.md)).
+**The product: `[ORG]AION`**, the AI Operating Nexus of one organization; its one definition is in the 49GAION Standard, §1.3, item 1 ([`49GAION/upstream/49GAION-UPSTREAM.md`](https://github.com/49g-holding/49GAION/blob/main/upstream/49GAION-UPSTREAM.md)).
 
 ## 2. Anatomy
 
@@ -16,8 +16,8 @@ An AIOC = **Panel + Back office + Versioned Definition**.
 
 | Layer | Definition |
 |---|---|
-| **Panel** | The interface: the organisation's own, unique to it, written in code, made from the 49GAION patterns; every task of the unit can be controlled from it. It includes a Health section: test results and stuck, returned and late items. |
-| **Back office** | The AI chat workspace where the unit's AI works: the AIOC's live working space (its instructions, files and settings) where its agents, led by its Chief of Staff, do the work. It is an authorised interface too, through the same controls as the Panel, and the keeper of the Panel, also after the Panel is built, so no separate admin back office is written. |
+| **Panel** | The interface: the organization's own, unique to it, written in code, made from the 49GAION patterns; every task of the unit can be controlled from it. It includes a Health section: test results and stuck, returned and late items. |
+| **Back office** | The AI chat workspace where the unit's AI works: the AIOC's live working space (its instructions, files and settings) where its agents, led by its Chief of Staff, do the work. It is an authorized interface too, through the same controls as the Panel, and the keeper of the Panel, also after the Panel is built, so no separate admin back office is written. |
 | **Versioned Definition** | The AIOC's one blueprint in git, from which the Panel and the Back office are built and rebuilt. |
 
 Each covers the other: if the Panel fails, the work goes on from the Back office, which can rebuild it. The HU ports, stop doors and signature prompts stay at the human gateway surface.
@@ -39,12 +39,12 @@ Every AIOC has a **Type**, recorded on its card, never in its name. The Type say
 
 | Type | Exists because |
 |---|---|
-| **Foundational** | Every organisation needs it |
-| **Structural** | Of the organisation's structure |
-| **Specialised** | The business needs it |
+| **Foundational** | Every organization needs it |
+| **Structural** | Of the organization's structure |
+| **Specialized** | The business needs it |
 | **Connector** | Other AIOCs must be connected and coordinated |
 
-The list is open. The hub of the operation, human and AI, is the Top Management Group, the first AIOC under the core, which builds everything in the operation. `[ORG]HOAC-TM` is the human hub: it decides and orders. 49GAION requires no separate AI hub unit; where an organisation has one, it is `[ORG]AIOC-OCO` (Organization Core Office), serving the operation under Top Management: every AIOC, at any depth, joins, is fixed, maintained and upgraded through it, and it gives no orders on what work is done. OCO sits under TM: TM orders it, meets its human needs and is its accountable seat; TM and `[ORG]HOAC-GOV` may each stop it (Standard §4.2, §4.3). Wherever this document names OCO, it reads: the hub of the operation, or that separate unit.
+The list is open. The hub of the operation, human and AI, is the Top Management Group, the first AIOC under the core, which builds everything in the operation. `[ORG]HOAC-TM` is the human hub: it decides and orders. 49GAION requires no separate AI hub unit; where an organization has one, it is `[ORG]AIOC-OCO` (Organization Core Office), serving the operation under Top Management: every AIOC, at any depth, joins, is fixed, maintained and upgraded through it, and it gives no orders on what work is done. OCO sits under TM: TM orders it, meets its human needs and is its accountable seat; TM and `[ORG]HOAC-GOV` may each stop it (Standard §4.2, §4.3). Wherever this document names OCO, it reads: the hub of the operation, or that separate unit.
 
 Sources: DR-0041.
 
@@ -78,7 +78,7 @@ Every AIOC has one input and one output of each kind (AI and HU), each with a Po
 
 ## 8. The Library, lineage, merge and split
 
-1. Every AIOC blueprint is an entry in the 49GAION Library: built once, configured per `[ORG]AION`, never rebuilt. During the design of an `[ORG]AION`, the blueprint of any capability not already in the 49GAION Library is added back to it, generalised and tested.
+1. Every AIOC blueprint is an entry in the 49GAION Library: built once, configured per `[ORG]AION`, never rebuilt. During the design of an `[ORG]AION`, the blueprint of any capability not already in the 49GAION Library is added back to it, generalized and tested.
 2. Each AIOC card records its lineage: which AIOCs and versions it came from.
 3. Self-Improvement may propose merging overlapping AIOCs or splitting an AIOC that has grown too broad. In an `[ORG]AION` the proposal is decided by `[ORG]HOAC-TM` and carried out through OCO; in 49GAION it is decided by the governing seat (GOV) of 49GAION (Standard §2). No AIOC is deleted, only replaced, and no fixed test is lost.
 4. **The mechanism register and the Reserve (GOV, 14 October 2026).** Every AIOC keeps, in its blueprint, one register of its mechanisms: what each does, where it lives, its state today and its target. It never deletes a row, and every change that builds a row cites it. Ideas not adopted go to the Reserve, with their reason and a reconsider-when trigger (Standard §2.1, §3.2).
@@ -87,7 +87,7 @@ Every AIOC has one input and one output of each kind (AI and HU), each with a Po
 ## 9. Blueprints and versions
 
 1. Each kind of AIOC has a versioned default ("mother") blueprint in the Library, filled from the template in [`../template/AIOC-BLUEPRINT-TEMPLATE.md`](../template/AIOC-BLUEPRINT-TEMPLATE.md).
-2. An organisation configures it in its `[ORG]AION` and records which version it took. Configuration lives in the blueprint's Configuration section; an AIOC with an empty slot does not join.
+2. An organization configures it in its `[ORG]AION` and records which version it took. Configuration lives in the blueprint's Configuration section; an AIOC with an empty slot does not join.
 3. Lessons return to the mother blueprint as tested proposals.
 
 ## 10. Composition
