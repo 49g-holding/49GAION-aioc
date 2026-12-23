@@ -396,8 +396,8 @@ The parts inside this AIOC (`docs/CELLS-AND-PODS.md`). One card per Cell and per
 
 | Code | Kind | Type | Filler kind | HOAC label | Parent | Attached to | Fixed test (owner) | External ports |
 |---|---|---|---|---|---|---|---|---|
-| `<[ORG]CELL-INITIALS>` | CELL | `<from the organization's list>` | `<human / ai / human-or-ai>` | `<none / [ORG]HOAC-...>` | `<code>` | `<the served position's Cell, for an AI assistant>` | `<test ID and version (seat)>` | `<none / service and direction>` |
-| `<[ORG]POD-INITIALS>` | POD | `<from the organization's list>` | — | `<none / [ORG]HOAC-...>` | `<code>` | — | `<test ID and version (seat)>` | — |
+| `<[ORG]CELL-INITIALS>` | CELL | `<from the organisation's list>` | `<human / ai / human-or-ai>` | `<none / [ORG]HOAC-...>` | `<code>` | `<the served position's Cell, for an AI assistant>` | `<test ID and version (seat)>` | `<none / service and direction>` |
+| `<[ORG]POD-INITIALS>` | POD | `<from the organisation's list>` | — | `<none / [ORG]HOAC-...>` | `<code>` | — | `<test ID and version (seat)>` | — |
 
 **Position codes only (GOV, 15 October 2026).** Every field of a card that points to a human (`accountable_to`, `label_holder`, `attached_to`, a signer's seat, a fixed test's seat) takes a position code only, in the form `<[ORG]CELL-INITIALS>`, `<[ORG]POD-INITIALS>` or `<[ORG]AIOC-INITIALS>`, never a person's name, initials of a person or internal person ID. Who holds a position is the organization's own mechanism, outside the system (Standard §5.2, Position Principle; DR-0049).
 
@@ -413,7 +413,7 @@ cell:
   # hoac: "<[ORG]HOAC-ACS | [ORG]HOAC-TM | [ORG]HOAC-GOV>"   # only on a Cell whose filler_kind is human; omit if none
   # authority_scope: { decision_types: ["<listed type>"], expires: "<YYYY-MM-DD>", authority: "<constituted | delegated>" }   # every Cell carrying a HOAC label (Standard §4.4, item 8)
   # attached_to: "<code of the served position's Cell>"   # only for an attached AI Cell; omit otherwise
-  type: "<from the organization's list>"
+  type: "<from the organisation's list>"
   filler_kind: "<human | ai | human-or-ai>"
   card_version: "<vN.N.N>"
   version: "<N.N.N>"
@@ -437,7 +437,7 @@ pod:
   full_name: "<Full name>"
   parent: "<code of this AIOC>"
   accountable_to: "<code of the human Cell carrying a HOAC label that this Pod answers to>"
-  type: "<from the organization's list>"
+  type: "<from the organisation's list>"
   inner_units: ["<[ORG]CELL-INITIALS>"]
   hoac: "<[ORG]HOAC-ACS | [ORG]HOAC-TM | [ORG]HOAC-GOV>"   # omit if none
   label_holder: "<code of the human Cell, in this Pod, that holds the label>"
