@@ -11,7 +11,7 @@ blueprint:
   status: "<draft | in force | replaced>"
   template:
     name: "49GAION AIOC Blueprint Template"
-    version: "v2.1.1"
+    version: "v2.2.0"
     source: "github.com/49g-holding/49GAION-aioc, template/AIOC-BLUEPRINT-TEMPLATE.md @ <commit>"
   mother:
     name: "<Library blueprint name>, or none yet"
@@ -27,19 +27,19 @@ blueprint:
 
 # Blueprint · `<[ORG]AIOC-INITIALS>` · `<Full name>` · `<blueprint version>`
 
-**The 49GAION AIOC Blueprint Template, `v2.1.1`.** Blank: every field is a placeholder; it holds no AIOC's content.
+**The 49GAION AIOC Blueprint Template, `v2.2.0`.** Blank: every field is a placeholder; it holds no AIOC's content.
 
-> **What this file is.** This is the one git file that defines an AIOC. It is its blueprint and its panel definition. It lists **every capability** the AIOC has, and each capability is written in **four parts: Definition, Process (SOP), Role card, Fixed test**. The AIOC's Panel and its Back office are both **built from this one file**. A change to the AIOC is a **tested git commit** to this file; the Panel then rebuilds from that commit, so the blueprint never drifts from what runs (`docs/WHAT-IS-AN-AIOC.md` §2). Where this template names `[ORG]AIOC-OCO`, it means the hub of the operation: the Top Management Group, or a separate `[ORG]AIOC-OCO` where the organisation has one. The Panel is the organisation's own interface, written in code; the Back office, the AI chat workspace, keeps it.
+> **What this file is.** This is the one git file that defines an AIOC. It is its blueprint and its panel definition. It lists **every capability** the AIOC has, and each capability is written in **four parts: Definition, Process (SOP), Role card, Fixed test**. The AIOC's Panel and its Back office are both **built from this one file**. A change to the AIOC is a **tested git commit** to this file; the Panel then rebuilds from that commit, so the blueprint never drifts from what runs (`docs/WHAT-IS-AN-AIOC.md` §2). Where this template names `[ORG]AIOC-OCO`, it means the hub of the operation: the Top Management Group, or a separate `[ORG]AIOC-OCO` where the organization has one. The Panel is the organization's own interface, written in code; the Back office, the AI chat workspace, keeps it.
 >
 > **How to fill it.**
-> 1. Copy this file into the AIOC's writing repository as `blueprint/<AIOC>-BLUEPRINT.md`. Record in the metadata block the **template version and the commit** it was copied from (each AIOC records this in its own repository; `49GAION-aioc` keeps no copy of any AIOC's blueprint), and the **mother blueprint and version** it was customised from, or "none yet".
+> 1. Copy this file into the AIOC's writing repository as `blueprint/<AIOC>-BLUEPRINT.md`. Record in the metadata block the **template version and the commit** it was copied from (each AIOC records this in its own repository; `49GAION-aioc` keeps no copy of any AIOC's blueprint), and the **mother blueprint and version** it was customized from, or "none yet".
 > 2. Fill every field. If a field does not apply, write "none" and say why.
 > 3. Keep the **standard capabilities** (§4). Adopt their default definitions (`docs/STANDARD-CAPABILITIES.md`) unless the AIOC differs, and record each difference in §11.
 > 4. Add one **functional capability** per function the AIOC performs (§5), each in the four parts.
-> 5. Write for any organisation where you can; the organisation's own names go in the organisation table (§2).
-> 6. Write positions, never people. No person's name appears anywhere: who holds a position is the organisation's own mechanism, outside the system (DR-0049).
+> 5. Write for any organization where you can; the organization's own names go in the organization table (§2).
+> 6. Write positions, never people. No person's name appears anywhere: who holds a position is the organization's own mechanism, outside the system (DR-0049).
 > 7. Cite every rule to its source by ID and version. Never invent a fact, a version, a score or an appointment. `NOT_RUN` is never PASS.
-> 8. **Names.** Capabilities have plain, recognisable English names — Chief of Staff, Office, Input socket, Panel, and the AIOC's own (for example Service Desk). They carry **no code and no branding**. Branded names exist only at the 49GAION level: `49GAION` for the framework, `[ORG]AION` for its product, `[ORG]AIOC-…` for cores (hub `standards/49GAION-NAMING-STANDARD.md`). The retired codes listed there are never used.
+> 8. **Names.** Capabilities have plain, recognizable English names — Chief of Staff, Office, Input socket, Panel, and the AIOC's own (for example Service Desk). They carry **no code and no branding**. Branded names exist only at the 49GAION level: `49GAION` for the framework, `[ORG]AION` for its product, `[ORG]AIOC-…` for cores (hub `standards/49GAION-NAMING-STANDARD.md`). The retired codes listed there are never used.
 
 Sources: DR-0041.
 
@@ -59,12 +59,12 @@ Sources: DR-0041.
 | Type | `<Foundational / Structural / Specialised / Connector / other (described)>`: why this AIOC exists (`docs/WHAT-IS-AN-AIOC.md` §4). |
 | `[ORG]AION` | `<[ORG]AION>`, based on 49GAION Standard `<version>` |
 | Versioned Definition | this file, at `<commit>`; the Panel and the Back office are built from it |
-| Organisation | `<organisation>` |
+| Organization | `<organisation>` |
 | Made from | the Library blueprint `<name>` `<version>`, or "none" |
 | Template | 49GAION AIOC Blueprint Template `<version>` at `<commit>` |
-| Mother | `<name, version>`, or "none yet". A Library mother is named in the Library register (`library/README.md` of `49GAION-protocol`), pinned by repository, path, version, commit and SHA-256. Where this file is itself a Library mother, it holds no organisation's data, and the organisation's own values live in its records repository (Naming Standard R9) |
+| Mother | `<name, version>`, or "none yet". A Library mother is named in the Library register (`library/README.md` of `49GAION-protocol`), pinned by repository, path, version, commit and SHA-256. Where this file is itself a Library mother, it holds no organization's data, and the organization's own values live in its records repository (Naming Standard R9) |
 | Blueprint version and status | `<vN.N.N>` · `<draft / in force / replaced>` |
-| Accountable seat (`[ORG]HOAC-ACS`) | the seat, by position code; who holds it is the organisation's own mechanism, outside the system |
+| Accountable seat (`[ORG]HOAC-ACS`) | the seat, by position code; who holds it is the organization's own mechanism, outside the system |
 | Reports to | the position or office above it |
 | Writing repository | `<org>aioc-<abbr>` (+ `-records`, `-records-restricted`) |
 | Code project | its code project, or "none" |
@@ -144,14 +144,14 @@ card:
 
 ---
 
-## 2. Organisation table and placement
+## 2. Organization table and placement
 
-### 2.1 Organisation table
-The design uses general terms; this table says what each term is in this organisation.
+### 2.1 Organization table
+The design uses general terms; this table says what each term is in this organization.
 
 | Term in the blueprint | In `<organisation>` |
 |---|---|
-| The Top Office (the only centre of decision: the Office of the root AIOC, the Charter; decisions are signed by human Cells carrying HOAC labels) | |
+| The Top Office (the only center of decision: the Office of the root AIOC, the Charter; decisions are signed by human Cells carrying HOAC labels) | |
 | **`[ORG]AIOC-OCO`** (every `[ORG]HOAC-ACS` request about this unit's AIs goes to it) | |
 | The engineering division | |
 | The IT and infrastructure division | |
@@ -170,13 +170,13 @@ The design uses general terms; this table says what each term is in this organis
 
 ## 3. Positions
 
-Every AIOC, Pod and Cell has one accountable `[ORG]HOAC-ACS` seat: it answers along `accountable_to` to the nearest HOAC above it, and the seat is that HOAC's, a human position (Standard §4.1, §4.2, item 6). Who holds it is never written here: it is the organisation's own mechanism, outside the system (DR-0049).
+Every AIOC, Pod and Cell has one accountable `[ORG]HOAC-ACS` seat: it answers along `accountable_to` to the nearest HOAC above it, and the seat is that HOAC's, a human position (Standard §4.1, §4.2, item 6). Who holds it is never written here: it is the organization's own mechanism, outside the system (DR-0049).
 
 | Position (standard title) | Purpose | Reports to | Run today by |
 |---|---|---|---|
 | | | | an AI agent / a human position |
 
-"Run today by" records only whether an AI agent or a human position runs it; who holds a human position is the organisation's own mechanism, outside the system and outside the Blueprint. A deputy of a human position is the organisation's own too (DR-0049). Two positions are two parties, and the Blueprint never counts or compares the persons behind positions (Standard §1.1, item 10).
+"Run today by" records only whether an AI agent or a human position runs it; who holds a human position is the organization's own mechanism, outside the system and outside the Blueprint. A deputy of a human position is the organization's own too (DR-0049). Two positions are two parties, and the Blueprint never counts or compares the persons behind positions (Standard §1.1, item 10).
 
 Each position's role pack (job description, responsibilities, limits, permissions, checklists, KPIs, coverage, handover, first week) is carried in the role cards of the capabilities it performs.
 
@@ -330,7 +330,7 @@ Sources: DR-0019.
 Anything in which this AIOC differs from the template defaults, and why.
 
 ## 12. Lessons and proposals to the mother
-One dated line per lesson, each with the test question it added and whether it was proposed to the mother (written without the organisation's details).
+One dated line per lesson, each with the test question it added and whether it was proposed to the mother (written without the organization's details).
 
 ## 13. For the `[ORG]HOAC-ACS` seat
 What the `[ORG]HOAC-ACS` seat is asked to decide. Money, people and legal matters are listed here so they are seen.
@@ -342,7 +342,7 @@ What the `[ORG]HOAC-ACS` seat is asked to decide. Money, people and legal matter
 ---
 
 ## 15. Configuration
-49GAION fixes the path; who holds each role is configured here (`docs/WHAT-IS-AN-AIOC.md` §5). Every slot is filled by this organisation or unit; **an AIOC with any empty slot does not pass the joining test** (Protocol §11). Each value records who set it, when, and in which version; a changed value records what it replaced.
+49GAION fixes the path; who holds each role is configured here (`docs/WHAT-IS-AN-AIOC.md` §5). Every slot is filled by this organization or unit; **an AIOC with any empty slot does not pass the joining test** (Protocol §11). Each value records who set it, when, and in which version; a changed value records what it replaced.
 
 | Slot | Value | Default offered by 49GAION | Set by | Date | Version | Replaces |
 |---|---|---|---|---|---|---|
@@ -351,7 +351,7 @@ What the `[ORG]HOAC-ACS` seat is asked to decide. Money, people and legal matter
 | Discussion limits (how far a discussion may go, and how requests are weighed) | | none: must be set | | | | |
 | Waiting deadlines (per status) | | none: must be set | | | | |
 | Bounce limit | | none: must be set | | | | |
-| Chain depth (maximum depth of Work Item chains; set by the organisation, no fixed cap) | | none: must be set | | | | |
+| Chain depth (maximum depth of Work Item chains; set by the organization, no fixed cap) | | none: must be set | | | | |
 | Halt-request priority | | immediate | | | | |
 | Budget cap (AI spend through the shared AI gateway, per AIOC) | | none: must be set | | | | |
 | Unattended action (`unattended_action`: what the Chief of Staff may do after an automatic wake-up with no human present; Protocol §7) | | read-record-triage | | | | |
@@ -365,7 +365,7 @@ What the `[ORG]HOAC-ACS` seat is asked to decide. Money, people and legal matter
 | Sensitivity classes of this AIOC's work and the default filler kind of each (Standard §1.5) | | none: must be set | | | | |
 | Move and return thresholds per Cell, and their window | | none: must be set | | | | |
 | Delegation ladder of each Chief of Staff (decides alone / decides and reports / only prepares / never), per class of act | | only prepares, for every class | | | | |
-| Move-on catalogue and stub age cap | | stub, default, mock, next item; 5 working days | | | | |
+| Move-on catalog and stub age cap | | stub, default, mock, next item; 5 working days | | | | |
 | Stuck-item thresholds per status, and the repair menu | | none: must be set | | | | |
 | Loop breaker (runs of one Cell on one item, per window) | | 3 runs in 2 hours | | | | |
 | Dispute exit: rounds before the exit, and the classes that go to the human | | 2 rounds; none: classes must be set | | | | |
@@ -379,13 +379,13 @@ What the `[ORG]HOAC-ACS` seat is asked to decide. Money, people and legal matter
 | Duty deputy: ruling life and weekly sample size | | 90 days; 10 | | | | |
 | Quiet windows: share of lower-stakes decisions | | none: must be set | | | | |
 
-A load line on the people behind positions, if any, is the organisation's own mechanism and record, outside the system, and is never set in a Blueprint (Standard §1.1, item 10; DR-0049).
+A load line on the people behind positions, if any, is the organization's own mechanism and record, outside the system, and is never set in a Blueprint (Standard §1.1, item 10; DR-0049).
 
 ---
 
 ## 16. Type
 - **Type:** `<Foundational / Structural / Specialised / Connector / other>`, as in §0.
-- **Why this AIOC exists in this organisation:** one sentence (the `[ORG]AION` decides which AIOCs the organisation has).
+- **Why this AIOC exists in this organization:** one sentence (the `[ORG]AION` decides which AIOCs the organization has).
 - **Type-specific test:** `<test ID and version>` · result `NOT_RUN`.
 
 The Type sets no count limit, no default connections and no mandatory sections. The Panel is a capability (§4.4), not a type.
@@ -396,10 +396,10 @@ The parts inside this AIOC (`docs/CELLS-AND-PODS.md`). One card per Cell and per
 
 | Code | Kind | Type | Filler kind | HOAC label | Parent | Attached to | Fixed test (owner) | External ports |
 |---|---|---|---|---|---|---|---|---|
-| `<[ORG]CELL-INITIALS>` | CELL | `<from the organisation's list>` | `<human / ai / human-or-ai>` | `<none / [ORG]HOAC-...>` | `<code>` | `<the served position's Cell, for an AI assistant>` | `<test ID and version (seat)>` | `<none / service and direction>` |
-| `<[ORG]POD-INITIALS>` | POD | `<from the organisation's list>` | — | `<none / [ORG]HOAC-...>` | `<code>` | — | `<test ID and version (seat)>` | — |
+| `<[ORG]CELL-INITIALS>` | CELL | `<from the organization's list>` | `<human / ai / human-or-ai>` | `<none / [ORG]HOAC-...>` | `<code>` | `<the served position's Cell, for an AI assistant>` | `<test ID and version (seat)>` | `<none / service and direction>` |
+| `<[ORG]POD-INITIALS>` | POD | `<from the organization's list>` | — | `<none / [ORG]HOAC-...>` | `<code>` | — | `<test ID and version (seat)>` | — |
 
-**Position codes only (GOV, 15 October 2026).** Every field of a card that points to a human (`accountable_to`, `label_holder`, `attached_to`, a signer's seat, a fixed test's seat) takes a position code only, in the form `<[ORG]CELL-INITIALS>`, `<[ORG]POD-INITIALS>` or `<[ORG]AIOC-INITIALS>`, never a person's name, initials of a person or internal person ID. Who holds a position is the organisation's own mechanism, outside the system (Standard §5.2, Position Principle; DR-0049).
+**Position codes only (GOV, 15 October 2026).** Every field of a card that points to a human (`accountable_to`, `label_holder`, `attached_to`, a signer's seat, a fixed test's seat) takes a position code only, in the form `<[ORG]CELL-INITIALS>`, `<[ORG]POD-INITIALS>` or `<[ORG]AIOC-INITIALS>`, never a person's name, initials of a person or internal person ID. Who holds a position is the organization's own mechanism, outside the system (Standard §5.2, Position Principle; DR-0049).
 
 **Complete card forms.** The blocks below carry every key the unit card schema requires and are the ones a Blueprint fills. A HOAC label sits only on a Cell whose filler kind is human (Standard §4.1, item 11). An attached AI Cell sits in this Blueprint, has this AIOC (or its Pod) as `parent`, and names the served position's Cell in `attached_to`.
 
@@ -413,7 +413,7 @@ cell:
   # hoac: "<[ORG]HOAC-ACS | [ORG]HOAC-TM | [ORG]HOAC-GOV>"   # only on a Cell whose filler_kind is human; omit if none
   # authority_scope: { decision_types: ["<listed type>"], expires: "<YYYY-MM-DD>", authority: "<constituted | delegated>" }   # every Cell carrying a HOAC label (Standard §4.4, item 8)
   # attached_to: "<code of the served position's Cell>"   # only for an attached AI Cell; omit otherwise
-  type: "<from the organisation's list>"
+  type: "<from the organization's list>"
   filler_kind: "<human | ai | human-or-ai>"
   card_version: "<vN.N.N>"
   version: "<N.N.N>"
@@ -428,7 +428,7 @@ cell:
     - { unit: "<code>", port: "stop", direction: "input", type: "HU", identification: "live-human-sign-in-at-gateway", accepted_content: ["stop"], authority_limit: "stop only", audit_trail: "<where recorded>", required_tests: ["<test ID and version>"], enforcement: "shared-gateway-outside-unit", stop_door: true }
 ```
 
-A Pod example (a Pod holds Cells only; a Pod with a HOAC label names its `label_holder`; a board behind a position is the organisation's own, DR-0049):
+A Pod example (a Pod holds Cells only; a Pod with a HOAC label names its `label_holder`; a board behind a position is the organization's own, DR-0049):
 
 ```yaml
 pod:
@@ -437,7 +437,7 @@ pod:
   full_name: "<Full name>"
   parent: "<code of this AIOC>"
   accountable_to: "<code of the human Cell carrying a HOAC label that this Pod answers to>"
-  type: "<from the organisation's list>"
+  type: "<from the organization's list>"
   inner_units: ["<[ORG]CELL-INITIALS>"]
   hoac: "<[ORG]HOAC-ACS | [ORG]HOAC-TM | [ORG]HOAC-GOV>"   # omit if none
   label_holder: "<code of the human Cell, in this Pod, that holds the label>"
@@ -491,14 +491,14 @@ Sources: DR-0019.
 |---|---|
 | Name | plain English |
 | Position and seat | the position; its accountable `[ORG]HOAC-ACS` seat |
-| Performed by | a bot, an agent or a human position; who holds a human position is the organisation's own mechanism, outside the system |
+| Performed by | a bot, an agent or a human position; who holds a human position is the organization's own mechanism, outside the system |
 | Purpose | one line |
 | Authority limits | alone / needs the owner / never — mirroring the panel switch |
 | Write location | the single place it writes |
 | Reports to | normally the Chief of Staff; the owner directly only in a board session |
 | Escalation | where and how |
 | Tools and access | which, through the panel; never credentials in instructions |
-| Cover | for an AI role, what takes over when it cannot; for a human position, nothing: its cover is the organisation's own mechanism |
+| Cover | for an AI role, what takes over when it cannot; for a human position, nothing: its cover is the organization's own mechanism |
 | Fixed test and score | the test ID |
 | Card version and status | — |
 
@@ -528,4 +528,4 @@ Every bot performing a role card has one identity card.
 
 Schema: `49GAION-protocol` `spec/schemas/bot-identity-card.schema.json`.
 
-*49GAION AIOC Blueprint Template v2.1.1 · Powered by 49GAION*
+*49GAION AIOC Blueprint Template v2.2.0 · Powered by 49GAION*
