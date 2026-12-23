@@ -1,6 +1,6 @@
 # 49GAION · the AIOC
 
-**Version `v2.3.0` · proposed; it awaits the word of the governing seat (GOV) of 49GAION (DR-0057).**
+**Version `v2.3.0` · approved by the governing seat (GOV) of 49GAION.**
 
 49GAION is an organization design framework: a framework for building organizations from interchangeable AI and human parts. This repository holds what an AIOC (AI Operating Core) is, and the blueprint template every AIOC is filled from.
 
